@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nour Amara | Portfolio — Systèmes distribués, Web & IoT</title>
+  <meta name="description" content="Portfolio de Nour Amara, étudiante en Master 2 Réseaux et Systèmes d'Information Distribués (RSID) à Oran : développement web, systèmes distribués CORBA, IoT et électronique embarquée.">
+  <meta name="author" content="Nour Amara">
+  <meta property="og:title" content="Nour Amara — Portfolio">
+  <meta property="og:description" content="Développement web, systèmes distribués et IoT.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark"><span>N</span><span>A</span></div>
+    <p class="loader-text mono">initialisation<span class="blink">_</span></p>
+  </div>
+
+  <div class="scroll-progress" id="progress"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#accueil" class="brand" aria-label="Retour à l'accueil">
+      <span class="brand-mark">NA</span>
+      <span class="brand-name">Nour<em>.</em>dev</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+      <a href="#a-propos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Changer de thème">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="circuit" aria-hidden="true">
+        <svg viewBox="0 0 800 600" preserveAspectRatio="none">
+          <path d="M0 120 H220 L260 160 H520 L560 120 H800" />
+          <path d="M0 460 H160 L200 420 H430 L470 460 H800" />
+          <path d="M610 0 V200 L650 240 V600" />
+          <circle cx="260" cy="160" r="4" /><circle cx="560" cy="120" r="4" /><circle cx="200" cy="420" r="4" />
+        </svg>
+      </div>
+
+      <div class="hero-text">
+        <p class="eyebrow mono" data-reveal>// bonjour, je suis</p>
+        <h1 class="hero-title">
+          <span class="split" data-text="Nour">Nour</span>
+          <em class="split" data-text="Amara">Amara</em>
+        </h1>
+        <p class="role mono"><span class="prompt">&gt;</span> <span id="typed"></span><span class="blink">|</span></p>
+        <p class="lead" data-reveal>
+          Étudiante en Master 2 <strong>Réseaux et Systèmes d'Information Distribués</strong> à Oran.
+          Je conçois des solutions logicielles, web et embarquées qui relient les personnes et les machines,
+          avec une même exigence : un code propre et une expérience soignée.
+        </p>
+        <div class="cta" data-reveal style="--d:.15s">
+          <a class="btn btn-primary magnetic" href="#projets">Explorer mes projets</a>
+          <a class="btn btn-ghost magnetic" href="#contact">Me contacter</a>
+        </div>
+        <div class="socials" data-reveal style="--d:.25s">
+          <a href="#" data-config="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" data-config="github" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="#" data-config="email" aria-label="Envoyer un email">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal style="--d:.2s">
+        <div class="arch img-reveal">
+          <div class="ring" aria-hidden="true"></div>
+          <img src="assets/img/nour-hero.jpg" alt="Portrait de Nour Amara" width="1920" height="1080">
+        </div>
+        <span class="chip chip-1 mono">ESP32</span>
+        <span class="chip chip-2 mono">CORBA</span>
+        <span class="chip chip-3 mono">Firebase</span>
+        <span class="chip chip-4 mono">RFID</span>
+      </div>
+    </section>
+
+    <!-- Bandeau défilant -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Java</span><span class="sep">✦</span><span>CORBA</span><span class="sep">✦</span><span>Firebase</span><span class="sep">✦</span><span>Supabase</span><span class="sep">✦</span><span>ESP32</span><span class="sep">✦</span><span>AWS Cloud Foundations</span><span class="sep">✦</span><span>MongoDB</span><span class="sep">✦</span><span>Arduino</span><span class="sep">✦</span><span>Tailwind CSS</span><span class="sep">✦</span><span>RFID</span><span class="sep">✦</span><span>TCP/IP</span><span class="sep">✦</span><span>Git</span><span class="sep">✦</span>
+        <span>Java</span><span class="sep">✦</span><span>CORBA</span><span class="sep">✦</span><span>Firebase</span><span class="sep">✦</span><span>Supabase</span><span class="sep">✦</span><span>ESP32</span><span class="sep">✦</span><span>AWS Cloud Foundations</span><span class="sep">✦</span><span>MongoDB</span><span class="sep">✦</span><span>Arduino</span><span class="sep">✦</span><span>Tailwind CSS</span><span class="sep">✦</span><span>RFID</span><span class="sep">✦</span><span>TCP/IP</span><span class="sep">✦</span><span>Git</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- À propos -->
+    <section id="a-propos" class="section">
+      <div class="section-head" data-reveal>
+        <span class="num mono">01</span>
+        <h2>À propos de moi</h2>
+      </div>
+
+      <div class="about">
+        <figure class="about-figure" data-reveal>
+          <div class="about-frame"></div>
+          <img class="img-reveal" src="assets/img/nour-about.jpg" alt="Nour Amara, photo de profil" loading="lazy">
+        </figure>
+
+        <div class="about-text" data-reveal style="--d:.1s">
+          <p>
+            Mon parcours mêle <strong>informatique</strong>, <strong>réseaux</strong> et <strong>électronique</strong>.
+            Cette polyvalence me permet de passer naturellement d'une interface web à un serveur distribué,
+            ou d'un capteur connecté à une base de données cloud.
+          </p>
+          <p>
+            Ce qui me motive : comprendre comment les systèmes communiquent entre eux, et construire des outils
+            utiles, fiables et agréables à utiliser. J'aime apprendre vite, travailler en équipe et transformer
+            un problème concret en solution technique.
+          </p>
+
+          <ul class="facts">
+            <li><span class="mono">Ville</span> Oran, Algérie</li>
+            <li><span class="mono">Formation</span> Master 2 RSID, USTO-MB</li>
+            <li><span class="mono">Intérêts</span> Systèmes distribués, IoT, cloud, développement web</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="section section-alt">
+      <div class="section-head" data-reveal>
+        <span class="num mono">02</span>
+        <h2>Compétences techniques</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card" data-reveal>
+          <h3><span class="mono">{ }</span> Langages de programmation</h3>
+          <div class="chips">
+            <span>Java</span><span>Python</span><span>C</span><span>Ada</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal style="--d:.05s">
+          <h3><span class="mono">&lt;/&gt;</span> Développement web</h3>
+          <div class="chips">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span><span>EmailJS</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal style="--d:.1s">
+          <h3><span class="mono">⇄</span> Réseaux &amp; systèmes distribués</h3>
+          <div class="chips">
+            <span>TCP/IP</span><span>RPL</span><span>DiffServ</span><span>QoS</span><span>CORBA</span><span>Client-serveur</span><span>Multithreading</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal style="--d:.15s">
+          <h3><span class="mono">☁</span> Cloud computing</h3>
+          <div class="chips">
+            <span>AWS</span><span>Amazon RDS</span><span>Auto Scaling</span><span>Load Balancing</span><span>Infrastructure cloud</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal style="--d:.2s">
+          <h3><span class="mono">▤</span> Bases de données</h3>
+          <div class="chips">
+            <span>MongoDB</span><span>PostgreSQL</span><span>Supabase</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal style="--d:.25s">
+          <h3><span class="mono">⚡</span> Embarqué &amp; électronique</h3>
+          <div class="chips">
+            <span>Arduino</span><span>Programmation embarquée</span><span>Composants électroniques</span><span>Capteurs</span>
+          </div>
+        </article>
+
+        <article class="skill-card wide" data-reveal style="--d:.3s">
+          <h3><span class="mono">⌘</span> Outils de développement</h3>
+          <div class="chips">
+            <span>Git</span><span>GitHub</span><span>Maven</span><span>Eclipse</span><span>Visual Studio Code</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="soft" data-reveal>
+        <h3 class="soft-title">Compétences professionnelles</h3>
+        <div class="chips soft-chips">
+          <span>Résolution de problèmes</span><span>Travail d'équipe</span><span>Adaptabilité</span>
+          <span>Recherche technique</span><span>Pensée analytique</span><span>Autonomie</span>
+          <span>Gestion de projet</span><span>Apprentissage continu</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="section">
+      <div class="section-head" data-reveal>
+        <span class="num mono">03</span>
+        <h2>Projets sélectionnés</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Projet 1 -->
+        <article class="project-card tilt" data-reveal>
+          <div class="project-media contain">
+            <img src="assets/projects/emergency.jpg" alt="Capture d'écran — Emergency Response System" loading="lazy" onerror="this.remove()">
+            <span class="media-label mono">capture à ajouter</span>
+          </div>
+          <div class="project-body">
+            <span class="tag mono">Master · Systèmes distribués</span>
+            <h3>Emergency Response System</h3>
+            <p>Système distribué de gestion des interventions d'urgence : signalements citoyens, serveur central, équipes de pompiers et tableau de bord administrateur.</p>
+            <div class="chips small">
+              <span>Java</span><span>CORBA</span><span>MongoDB</span><span>Python</span>
+            </div>
+            <div class="project-actions">
+              <button class="link-btn" data-project="emergency">Voir le détail →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="project-card tilt" data-reveal style="--d:.1s">
+          <div class="project-media">
+            <img src="assets/projects/waldisafe.jpg" alt="Capture d'écran — WaldiSafe" loading="lazy" onerror="this.remove()">
+            <span class="media-label mono">capture à ajouter</span>
+          </div>
+          <div class="project-body">
+            <span class="tag mono">IoT · Électronique embarquée</span>
+            <h3>WaldiSafe</h3>
+            <p>Système intelligent de suivi de présence et de sécurité scolaire : lecture RFID, géolocalisation GPS, synchronisation cloud et alertes en temps réel.</p>
+            <div class="chips small">
+              <span>ESP32</span><span>RFID RC522</span><span>GPS NEO-6M</span><span>Firebase</span>
+            </div>
+            <div class="project-actions">
+              <button class="link-btn" data-project="waldisafe">Voir le détail →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="project-card tilt" data-reveal style="--d:.2s">
+          <div class="project-media">
+            <img src="assets/projects/servelio.jpg" alt="Capture d'écran — SERVELIO" loading="lazy" onerror="this.remove()">
+            <span class="media-label mono">capture à ajouter</span>
+          </div>
+          <div class="project-body">
+            <span class="tag mono">Web · Licence</span>
+            <h3>SERVELIO</h3>
+            <p>Plateforme web d'échange de services entre particuliers : publication d'offres et de demandes, recherche multicritère, réservation par calendrier et notifications.</p>
+            <div class="chips small">
+              <span>JavaScript</span><span>Tailwind CSS</span><span>Supabase</span><span>EmailJS</span>
+            </div>
+            <div class="project-actions">
+              <button class="link-btn" data-project="servelio">Voir le détail →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section id="parcours" class="section section-alt">
+      <div class="section-head" data-reveal>
+        <span class="num mono">04</span>
+        <h2>Parcours &amp; formation</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-reveal>
+          <span class="dot"></span>
+          <span class="period mono">2026 — 2027 · en cours</span>
+          <h3>Master 2 — Réseaux et Systèmes d'Information Distribués (RSID)</h3>
+          <p>Université des Sciences et de la Technologie d'Oran Mohamed Boudiaf (USTO-MB), Oran.<br>
+            Projet de fin d'études : <em>Emergency Response System</em>, architecture distribuée CORBA.</p>
+        </div>
+        <div class="timeline-item" data-reveal style="--d:.1s">
+          <span class="dot"></span>
+          <span class="period mono">2025 — 2026</span>
+          <h3>Option RSID — Technologie des Systèmes Embarqués</h3>
+          <p>Projet en équipe de quatre : <em>WaldiSafe</em>, système IoT basé sur ESP32, RFID et GPS.</p>
+        </div>
+        <div class="timeline-item" data-reveal style="--d:.2s">
+          <span class="dot"></span>
+          <span class="period mono">2024 — 2025</span>
+          <h3>Licence en Informatique — Systèmes Informatiques (SI)</h3>
+          <p>USTO-MB, Faculté des Mathématiques et Informatique.<br>
+            Mémoire : conception et réalisation du site web <em>SERVELIO</em>, plateforme d'échange de services entre particuliers.</p>
+        </div>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card badge-card" data-reveal>
+          <div class="badge-visual">
+            <img src="assets/certs/aws-cloud-foundations.png" alt="Badge AWS Academy Graduate – Cloud Foundations – Training Badge, Nour Amara" loading="lazy">
+          </div>
+          <div class="badge-info">
+            <span class="cert-kicker">AWS Academy · Badge obtenu</span>
+            <h3>AWS Academy Graduate – Cloud Foundations</h3>
+            <p>Initiation aux fondamentaux du cloud AWS, validée par un badge de formation numérique.</p>
+            <ul class="badge-meta mono">
+              <li><span>Délivré le</span> 7 décembre 2026</li>
+              <li><span>Durée</span> 20 heures de formation</li>
+            </ul>
+            <a class="btn btn-ghost magnetic" href="https://www.credly.com/go/oAdj3q2o" target="_blank" rel="noopener">Vérifier le badge ↗</a>
+          </div>
+        </article>
+
+        <article class="cert-card" data-reveal style="--d:.1s">
+          <span class="cert-kicker">AWS · travaux pratiques</span>
+          <h3>Travaux pratiques AWS</h3>
+          <p>Configuration de services cloud dans un cadre académique : bases de données, mise à l'échelle et répartition de charge.</p>
+          <div class="chips small"><span>Amazon RDS</span><span>Auto Scaling</span><span>Load Balancing</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="section-head" data-reveal>
+        <span class="num mono">05</span>
+        <h2>Travaillons ensemble</h2>
+      </div>
+
+      <div class="contact">
+        <div class="contact-info" data-reveal>
+          <p class="lead-sm">Un projet, une opportunité de stage ou une idée à partager ? Écrivez-moi, je serai ravie d'échanger.</p>
+          <ul class="contact-links">
+            <li><a href="#" data-config="email">✉&nbsp; Email</a></li>
+            <li><a href="#" data-config="linkedin" target="_blank" rel="noopener">in&nbsp; LinkedIn</a></li>
+            <li><a href="#" data-config="github" target="_blank" rel="noopener">&lt;/&gt;&nbsp; GitHub</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal style="--d:.1s" novalidate>
+          <label>
+            <span class="mono">Nom</span>
+            <input type="text" name="name" placeholder="Votre nom" required autocomplete="name">
+          </label>
+          <label>
+            <span class="mono">Email</span>
+            <input type="email" name="email" placeholder="vous@exemple.com" required autocomplete="email">
+          </label>
+          <label>
+            <span class="mono">Message</span>
+            <textarea name="message" rows="5" placeholder="Votre message…" required></textarea>
+          </label>
+          <button class="btn btn-primary magnetic" type="submit">Envoyer le message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span class="mono">&copy; <span id="year"></span></span> Nour Amara · Conçu avec soin à Oran</p>
+    <a href="#accueil" class="mono">↑ retour en haut</a>
+  </footer>
+
+  <!-- Modal projet -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="pdTitle">
+    <button class="dialog-close" id="pdClose" aria-label="Fermer">×</button>
+    <div class="dialog-body" id="pdBody">
+      <span class="tag mono" id="pdTag"></span>
+      <h2 id="pdTitle"></h2>
+      <p class="pd-desc" id="pdDesc"></p>
+      <div class="pd-grid">
+        <div><h4 class="mono">Problème adressé</h4><p id="pdProblem"></p></div>
+        <div><h4 class="mono">Fonctionnalités principales</h4><ul id="pdFeatures"></ul></div>
+        <div><h4 class="mono">Technologies</h4><div class="chips small" id="pdTech"></div></div>
+        <div><h4 class="mono">Mes contributions</h4><ul id="pdContrib"></ul></div>
+      </div>
+      <div class="pd-gallery" id="pdGallery"></div>
+      <div class="pd-links">
+        <a class="btn btn-ghost" href="#" target="_blank" rel="noopener" id="pdRepo">GitHub ↗</a>
+        <a class="btn btn-primary" href="#" target="_blank" rel="noopener" id="pdDemo">Démo live ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
